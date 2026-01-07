@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hover-list</title>
+    <link rel="stylesheet" href="main.css">
+    <script src="preload.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <ul class="hover_list">
+            <li class="hover_list-item">
+                <a class="first" href="#">
+                    <p class="left" data-text="Another">Left</p>
+                    <p class="right" data-text="Text">Right</p>
+                    <img class="hover-image" src="/3.jpg" alt="1" rel="preload" as="image" fetchpriority="high">
+                </a>
+            </li>
+            <li class="hover_list-item">
+                <a href="#">
+                    <p class="left" data-text="Another">Left</p>
+                    <p class="right" data-text="Text">Right</p>
+                    <img class="hover-image" src="/2.jpg" alt="2" rel="preload" as="image" fetchpriority="high">
+                </a>
+            </li>
+            <li class="hover_list-item">
+                <a href="#">
+                    <p class="left" data-text="Another">Left</p>
+                    <p class="right" data-text="Text">Right</p>
+                    <img class="hover-image" src="/4.jpg" alt="3" rel="preload" as="image" fetchpriority="high">
+                </a>
+            </li>
+        </ul>
+        <div class="image-box"></div>
+    </div>
+</body>
+
+</html>

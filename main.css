@@ -1,0 +1,99 @@
+body {
+    overflow: hidden;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    color: #000;
+    text-decoration: none;
+}
+
+.container {
+    margin: 0 auto;
+    width: 90%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.hover_list {
+    width: 50vw;
+    height: 50vh;
+}
+
+.hover_list-item {
+    border-bottom: 1px solid black;
+}
+
+.hover_list-item:first-child {
+    border-top: 1px solid black;
+}
+
+.hover_list-item a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+    height: 12vh;
+}
+
+p.left,
+p.right {
+    font-size: 48px;
+    color: #333;
+    display: block;
+    will-change: transform;
+    transition: transform 0.4s cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+p::after {
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    pointer-events: none;
+    content: attr(data-text);
+    transform: translateY(-110%);
+    transition: transform 0.75s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+a:hover p::after {
+    transform: translateY(-110%);
+}
+
+a:hover p {
+    transform: translateY(110%);
+}
+
+.image-box {
+    position: absolute;
+    right: 0;
+    top: 10vh;
+    width: 30vw;
+    height: 70vh;
+    background-size: cover;
+    background-image: url('/1.jpg');
+    z-index: 1;
+}
+
+a img {
+    position: absolute;
+    right: 0;
+    top: 10vh;
+    width: 30vw;
+    height: 70vh;
+    object-fit: cover;
+    transform: scale(0);
+    transition: transform 1s cubic-bezier(0.23, 1, 0.32, 1);
+    z-index: 3;
+}
+
+a:hover img {
+    transform: scale(1);
+}
